@@ -1,4 +1,24 @@
 
+[](https://glammr.us/@librarymonster/117662055263049537)
+---
+
+Library Monster - 11/22/2026
+
+Huge thanks to @Billydraws1 for this  GOAT pfp! https://bsky.app/profile/billydraws2.bsky.social/post/3n2snqmumtc2tBilly was a fantastic artist to commission, always positive and professional with my goofy concept and now it looks SO COOL and alsocracks me up every time I look at it (in the most delighted + satisfied way!) [#Artists](https://glammr.us/tags/Artists) [#Art](https://glammr.us/tags/Art) [#Cyberpunk](https://glammr.us/tags/Cyberpunk) [#PFPs](https://glammr.us/tags/PFPs)
+
+Tags: [#artists](https://glammr.us/tags/artists) [#art](https://glammr.us/tags/art) [#cyberpunk](https://glammr.us/tags/cyberpunk) [#PFPS](https://glammr.us/tags/PFPS)
+
+
+[](https://glammr.us/@librarymonster/117661967540209597)
+---
+
+Library Monster - 11/22/2026
+
+[#TropesWithoutBorders](https://glammr.us/tags/TropesWithoutBorders) is still down bc my system is busy importing & extracting stories & their metadata. Couple wks ago, I bought an 8TB HDD to this end but it moved too slowly - even connected by SATA it took 2 days on data moving operations with calibre that my SDD takes abt 6-7 hrs to do. So, I returned it today.I might've broken my SNAP Raid setup while I was messing with my system's drives with this. Gotta take a look at that 🫣🥺
+
+Tags: [#TropesWithoutBorders](https://glammr.us/tags/TropesWithoutBorders)
+
+
 [](https://glammr.us/@librarymonster/117617444644501919)
 ---
 
@@ -175,24 +195,6 @@ I'm going to reminisce. In college in late 00s, I would go to my favorite coffee
 Library Monster - 10/7/2026
 
 I don't like inflatable lawn decorations. They're so sad deflated in the mornings when I walk my dogs :(
-
-
-[](https://glammr.us/@librarymonster/117380601520789829)
----
-
-Library Monster - 10/4/2026
-
-[#FDQ](https://glammr.us/tags/FDQ) Fandom Discussion Question of the week https://glammr.us/@librarymonster/116997836792003968 :PFandom *assignment* this weekend: print out at least one of your favorite pieces of fanart & glue it into your diary/journal/calendar/etc. Take a picture of it & share! OR just share the image you'd print out if you had a printer/had the time to print something at the library (I gotcha - there really isn't enough time in the day!)
-
-Tags: [#FDQ](https://glammr.us/tags/FDQ)
-
-
-[](https://glammr.us/@librarymonster/117309650567570788)
----
-
-Library Monster - 9/21/2026
-
-like half an hour later, upon reflection, idk why it mattered so much that obsidian's logo appear upon launch on my linux desktop taskbar. that was a waste of timeit's a nice logo tho
 
 
 [DogDog - feed dogs with every search](https://www.dogdog.org/)
