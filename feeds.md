@@ -1,4 +1,24 @@
 
+[](https://glammr.us/@librarymonster/117666344674458047)
+---
+
+Library Monster - 11/23/2026
+
+Rereading [#TheHungerGames](https://glammr.us/tags/TheHungerGames) with [#Everlark](https://glammr.us/tags/Everlark) glasses and [#Goodreads](https://glammr.us/tags/Goodreads) isn't putting it into my "Currently Reading" bucket??? Straight to jail! Rereading counts!
+
+Tags: [#thehungergames](https://glammr.us/tags/thehungergames) [#Everlark](https://glammr.us/tags/Everlark) [#goodreads](https://glammr.us/tags/goodreads)
+
+
+[](https://glammr.us/@librarymonster/117666196616962374)
+---
+
+Library Monster - 11/23/2026
+
+[#Etsy](https://glammr.us/tags/Etsy) alternatives? I feel like if [#Shopify](https://glammr.us/tags/Shopify) isn't like Etsy already re: AI training & whatnot, it will be soon, so I don't want to turn to it. I have my own website; I could just keep my stuff on there with a connection to my PayPal? I wonder if there's a webring of [#IndieWeb](https://glammr.us/tags/IndieWeb) artisans that only have their stuff available for purchase on their website (that's not using Shopify, etc)...
+
+Tags: [#etsy](https://glammr.us/tags/etsy) [#shopify](https://glammr.us/tags/shopify) [#indieweb](https://glammr.us/tags/indieweb)
+
+
 [](https://glammr.us/@librarymonster/117662055263049537)
 ---
 
@@ -179,22 +199,6 @@ Tags: [#books](https://glammr.us/tags/books)
 Library Monster - 10/21/2026
 
 I'd find about 20 songs - both new and old because I was young & didn't rly know a ton of older music; also I was attached to Supernatural which got me into classic rock. I'd burn them to a blank CD (laptops had CD/DVD drives in them). I'd name the mix  a dramatic phrase or quote. I'd write really tiny to get all the track numbers & songs on the CD too. I still have all of those CDs. Fediverse we should take a look at them together and laugh 😂 🧵 2/2
-
-
-[](https://glammr.us/@librarymonster/117479418385611651)
----
-
-Library Monster - 10/21/2026
-
-I'm going to reminisce. In college in late 00s, I would go to my favorite coffee place called Hidden Grounds Coffee - smelling of fresh bread & coffee beans, cozy warm yellow lights, worn couches & old wooden chairs & tables - on a day I didn't have any responsibilities that couldn't be put off. I'd plug my laptop in, get a muffin, coffee, settle with headphones on. The whole day, I'd be there researching & sampling new music using Wikipedia, Bandcamp, iTunes, Torrenting, YouTube, etc.🧵1/2
-
-
-[](https://glammr.us/@librarymonster/117400017571254105)
----
-
-Library Monster - 10/7/2026
-
-I don't like inflatable lawn decorations. They're so sad deflated in the mornings when I walk my dogs :(
 
 
 [DogDog - feed dogs with every search](https://www.dogdog.org/)
