@@ -1,4 +1,14 @@
 
+[](https://glammr.us/@librarymonster/117672110987399665)
+---
+
+Library Monster - 11/24/2026
+
+[#TropesWithoutBorders](https://glammr.us/tags/TropesWithoutBorders) I think I'm gonna upload the catalog when I hit 500,000 stories. I'm not sure if that's halfway through the completed fics on this AO3 archive or not; I only know there's about 1,800,000 total. I could wait until I've got 900,000 for a true "I'm halfway through" milestone but I'm feeling restless...
+
+Tags: [#TropesWithoutBorders](https://glammr.us/tags/TropesWithoutBorders)
+
+
 [](https://glammr.us/@librarymonster/117666344674458047)
 ---
 
@@ -191,14 +201,6 @@ Library Monster - 10/22/2026
 I just let go of a book - returned it early and relinquished it to my DNR pile - after getting 31% through it, and I think that's my new threshold. If I'm not feeling it by 30% in, I *need* to fight against the urge to complete, bc 60% more of the slog to read it is not worth it.What're your DNR thresholds? ((Now that I think about it, it could be fun to track how many [#books](https://glammr.us/tags/books) I can read 30% of and frame that like an accomplishment. I mean, it's a great reader's advisory goal tbh))
 
 Tags: [#books](https://glammr.us/tags/books)
-
-
-[](https://glammr.us/@librarymonster/117479498529151846)
----
-
-Library Monster - 10/21/2026
-
-I'd find about 20 songs - both new and old because I was young & didn't rly know a ton of older music; also I was attached to Supernatural which got me into classic rock. I'd burn them to a blank CD (laptops had CD/DVD drives in them). I'd name the mix  a dramatic phrase or quote. I'd write really tiny to get all the track numbers & songs on the CD too. I still have all of those CDs. Fediverse we should take a look at them together and laugh 😂 🧵 2/2
 
 
 [DogDog - feed dogs with every search](https://www.dogdog.org/)
