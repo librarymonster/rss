@@ -1,4 +1,14 @@
 
+[](https://glammr.us/@librarymonster/117683229569658885)
+---
+
+Library Monster - 11/26/2026
+
+Happy Thanksgiving! Just finished rereading [#HungerGames](https://glammr.us/tags/HungerGames) Catching Fire. I'm excited to read Mockingjay now bc I don't rly recall the plot or details but I remember thinking it got darker, hit harder, and the movies didn't do it justice [#bookstodon](https://glammr.us/tags/bookstodon)
+
+Tags: [#hungergames](https://glammr.us/tags/hungergames) [#bookstodon](https://glammr.us/tags/bookstodon)
+
+
 [](https://glammr.us/@librarymonster/117672110987399665)
 ---
 
@@ -191,16 +201,6 @@ Tags: [#FDQ](https://glammr.us/tags/FDQ)
 Library Monster - 10/22/2026
 
 Yesterday I saw something somewhere that was like "the psychology of people who don't post images of themselves online" and I was like IS THIS MY TIME!??? 😂 Let me do a manifesto about the entire friggin paradigm of non-anonymous platforms destroying privacy AND THE FUN OF THE INTERNET ENTIRELY That kids are "Growing Up in Public" (book title abt this) is so shitty. Hugs to my poor Gen Z & Alphas. My advice - find smaller, weirder text-only anonymous places to explore! They do still exist 💛
-
-
-[](https://glammr.us/@librarymonster/117484976393743894)
----
-
-Library Monster - 10/22/2026
-
-I just let go of a book - returned it early and relinquished it to my DNR pile - after getting 31% through it, and I think that's my new threshold. If I'm not feeling it by 30% in, I *need* to fight against the urge to complete, bc 60% more of the slog to read it is not worth it.What're your DNR thresholds? ((Now that I think about it, it could be fun to track how many [#books](https://glammr.us/tags/books) I can read 30% of and frame that like an accomplishment. I mean, it's a great reader's advisory goal tbh))
-
-Tags: [#books](https://glammr.us/tags/books)
 
 
 [DogDog - feed dogs with every search](https://www.dogdog.org/)
