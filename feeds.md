@@ -1,4 +1,14 @@
 
+[](https://glammr.us/@librarymonster/117688781983455029)
+---
+
+Library Monster - 11/27/2026
+
+7 zipped folders down, 15 more to go. I will never do this again 😂 💀 I’ve built a way to contact me to take fics down if their URLs are broken (will automate that later), but now I’m thinking I’ll build a submission form where, after this archive index project is finished, fic authors can submit their stories’ metadata + home URLs (no need for it to be AO3 platform) to have their fics included in the search results if they’d like. [#TropesWithoutBorders](https://glammr.us/tags/TropesWithoutBorders)
+
+Tags: [#TropesWithoutBorders](https://glammr.us/tags/TropesWithoutBorders)
+
+
 [](https://glammr.us/@librarymonster/117683229569658885)
 ---
 
@@ -193,14 +203,6 @@ Library Monster - 10/24/2026
 [#FDQ](https://glammr.us/tags/FDQ) Fandom Discussion Question of the week https://glammr.us/@librarymonster/116997836792003968 :PWhat color do you most closely associate with your current blorbo and/or ship and why?
 
 Tags: [#FDQ](https://glammr.us/tags/FDQ)
-
-
-[](https://glammr.us/@librarymonster/117485107960271157)
----
-
-Library Monster - 10/22/2026
-
-Yesterday I saw something somewhere that was like "the psychology of people who don't post images of themselves online" and I was like IS THIS MY TIME!??? 😂 Let me do a manifesto about the entire friggin paradigm of non-anonymous platforms destroying privacy AND THE FUN OF THE INTERNET ENTIRELY That kids are "Growing Up in Public" (book title abt this) is so shitty. Hugs to my poor Gen Z & Alphas. My advice - find smaller, weirder text-only anonymous places to explore! They do still exist 💛
 
 
 [DogDog - feed dogs with every search](https://www.dogdog.org/)
