@@ -1,4 +1,12 @@
 
+[](https://glammr.us/@librarymonster/117742951355890604)
+---
+
+Library Monster - 12/7/2026
+
+Proton not giving me the student unlimited plus discount. I had a 40% off annual subscription discount I got last year for Cyber Monday or something. Not sure why that should disqualify me for the student discount this year though? I do get the student discount for a different cheaper plan that I've never had before though so I guess I'll go with that? :/
+
+
 [](https://glammr.us/@librarymonster/117688781983455029)
 ---
 
@@ -193,16 +201,6 @@ LM.io Collection - 10/25/2026
 After my Kobo's latest firmware update, something went wrong with djazz.se and I couldn't sideload my fanfics anymore 😱 Then I got redirected to this site yesterday. New look! New name! And it works! ✨✨✨
 
 Tags: [#Access: website/web app](https://librarymonster.raindrop.page/lm-io-collection-69723429/view/sort=-created&search=%23%22Access%3A%20website%2Fweb%20app%22) [#DRM-free](https://librarymonster.raindrop.page/lm-io-collection-69723429/view/sort=-created&search=%23DRM-free) [#eBooks](https://librarymonster.raindrop.page/lm-io-collection-69723429/view/sort=-created&search=%23eBooks) [#Reading](https://librarymonster.raindrop.page/lm-io-collection-69723429/view/sort=-created&search=%23Reading) [#Fandom](https://librarymonster.raindrop.page/lm-io-collection-69723429/view/sort=-created&search=%23Fandom)
-
-
-[](https://glammr.us/@librarymonster/117496556954242953)
----
-
-Library Monster - 10/24/2026
-
-[#FDQ](https://glammr.us/tags/FDQ) Fandom Discussion Question of the week https://glammr.us/@librarymonster/116997836792003968 :PWhat color do you most closely associate with your current blorbo and/or ship and why?
-
-Tags: [#FDQ](https://glammr.us/tags/FDQ)
 
 
 [DogDog - feed dogs with every search](https://www.dogdog.org/)
