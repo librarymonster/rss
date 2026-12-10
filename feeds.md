@@ -1,4 +1,44 @@
 
+[](https://glammr.us/@librarymonster/117760553304126837)
+---
+
+Library Monster - 12/10/2026
+
+I see this on [#SocialMedia](https://glammr.us/tags/SocialMedia) & I gotta set it straight:There is no particular generation better than another in "converting PDFs" bc there's no damn way to convert [#PDFs](https://glammr.us/tags/PDFs) into anything remotely editable that won't drive you insane editing re: formatting. UNLESS you're paying a ton to Adobe, which, lame.PDFs are straight instructions to printers with zero formatting code. That's why they're final documents that should not be converted. Find the doc you exported as a PDF & edit that instead.
+
+Tags: [#socialmedia](https://glammr.us/tags/socialmedia) [#pdfs](https://glammr.us/tags/pdfs)
+
+
+[](https://glammr.us/@librarymonster/117757594501017247)
+---
+
+Library Monster - 12/9/2026
+
+modern storming of the Bastille could be overtaking an [#AI](https://glammr.us/tags/AI) data center and distributing the servers to the people (or their community centers, schools, libraries) to build their own homelabs
+
+Tags: [#ai](https://glammr.us/tags/ai)
+
+
+[](https://glammr.us/@librarymonster/117757495241655978)
+---
+
+Library Monster - 12/9/2026
+
+PS I also created my About page! Learn more about what I'm talking about when I tag [#TropesWithoutBorders](https://glammr.us/tags/TropesWithoutBorders) with updates  https://twb.ia2.lol/about.html
+
+Tags: [#TropesWithoutBorders](https://glammr.us/tags/TropesWithoutBorders)
+
+
+[](https://glammr.us/@librarymonster/117757468971497178)
+---
+
+Library Monster - 12/9/2026
+
+[#TropesWithoutBorders](https://glammr.us/tags/TropesWithoutBorders) project continued. While the 8 TB HDD did not work for storing these fics & I returned it, my 1 TB SSD is doing fine. But I've discovered Calibre will crash like a house of cards at 726,000 stories. So I have a different 1 TB SSD in my system - my Windows boot drive - and gonna create a brand new Calibre library there to keep going.Complications: duplicates will happen, and also to handle the json exports, I'm purchasing 32 gigs of RAM
+
+Tags: [#TropesWithoutBorders](https://glammr.us/tags/TropesWithoutBorders)
+
+
 [](https://glammr.us/@librarymonster/117742951355890604)
 ---
 
@@ -153,44 +193,6 @@ Tags: [#TropesWithoutBorders](https://glammr.us/tags/TropesWithoutBorders)
 Library Monster - 11/9/2026
 
 Even after AO3 comes back up, this will be a useful alternate and complementary filtering and searching tool for fics. (Also, I'm not interested in serving these fics; maybe I'll let ppl request and I'll see what I can do to email specific fics, but if my site got a lot of traffic, I'd drown under the requests. Rather, I'd offer the AO3 URL as a metadata field to capture so you could find it on wayback machine or something (or on AO3 when it's back up)) 🧵 3/3
-
-
-[](https://glammr.us/@librarymonster/117587336744684985)
----
-
-Library Monster - 11/9/2026
-
-So, thanks to an amazing user in r/DHExchange I've got the 2025-2026 scrape of AO3. I'll import into calibre, generate a catalog .json file, and get started with JavaScript to make it possible to search AO3 works by their catalog metadata to search using ANDs and ORs like that. 🧵 2/3
-
-
-[](https://glammr.us/@librarymonster/117587314715855186)
----
-
-Library Monster - 11/9/2026
-
-Okay my thoughts on how to help with [#AO3](https://glammr.us/tags/AO3) down. My gripe with AO3 was always that I could never use the search page to find my favorite tropes across fandoms or ships. You couldn't say "please give me 'Android AU' or 'Hurt/Comfort' in either Supernatural OR X-Files" and get matches. 🧵 1/2
-
-Tags: [#ao3](https://glammr.us/tags/ao3)
-
-
-[](https://glammr.us/@librarymonster/117527363846031443)
----
-
-Library Monster - 10/30/2026
-
-Trying to figure out what I can do to help regarding my *massive* collection of fandom-specific fics now that [#AO3](https://glammr.us/tags/AO3) is down... This is and was always the problem with having a single centralized archive...Are ppl using the wayback machine? Archive.org can be your new best friend
-
-Tags: [#ao3](https://glammr.us/tags/ao3)
-
-
-[](https://glammr.us/@librarymonster/117504225858342365)
----
-
-Library Monster - 10/25/2026
-
-Tonight I'm watching [#Colony](https://glammr.us/tags/Colony) the 2026 [#zombie](https://glammr.us/tags/zombie) movie from South Korea. 8 minutes in and the acting and production value is top notch. So excited for the zombies to appear 🧟
-
-Tags: [#colony](https://glammr.us/tags/colony) [#zombie](https://glammr.us/tags/zombie)
 
 
 [BookDrop](https://bookdrop.cc/)
