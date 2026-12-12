@@ -1,4 +1,14 @@
 
+[](https://glammr.us/@librarymonster/117767928748270100)
+---
+
+Library Monster - 12/11/2026
+
+:( I turned [#PracticalMagic](https://glammr.us/tags/PracticalMagic) 2 off. Lots of bad dialogue and bad acting but the final straw was when the daughter didn't bring Jett whipped cream.
+
+Tags: [#practicalmagic](https://glammr.us/tags/practicalmagic)
+
+
 [](https://glammr.us/@librarymonster/117760553304126837)
 ---
 
@@ -185,14 +195,6 @@ Library Monster - 11/10/2026
 We're gonna call it [#TropesWithoutBorders](https://glammr.us/tags/TropesWithoutBorders) I'm gonna use this tag to track my progress on this 😅
 
 Tags: [#TropesWithoutBorders](https://glammr.us/tags/TropesWithoutBorders)
-
-
-[](https://glammr.us/@librarymonster/117587339421288273)
----
-
-Library Monster - 11/9/2026
-
-Even after AO3 comes back up, this will be a useful alternate and complementary filtering and searching tool for fics. (Also, I'm not interested in serving these fics; maybe I'll let ppl request and I'll see what I can do to email specific fics, but if my site got a lot of traffic, I'd drown under the requests. Rather, I'd offer the AO3 URL as a metadata field to capture so you could find it on wayback machine or something (or on AO3 when it's back up)) 🧵 3/3
 
 
 [BookDrop](https://bookdrop.cc/)
