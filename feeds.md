@@ -1,4 +1,24 @@
 
+[](https://glammr.us/@librarymonster/117781236703830284)
+---
+
+Library Monster - 12/13/2026
+
+[#TropesWithoutBorders](https://glammr.us/tags/TropesWithoutBorders) I've used the phrase "unlimited Boolean operators" to describe my discovery layer; why it's different compared to AO3's works search page & sidebar filters (FFN's too). But [#AO3](https://glammr.us/tags/AO3) does use Boolean & elastic search so that might sound uninformed. The clincher is that nobody has **multiple OR fields.** Trying to make it happen now. We'll see 🤞If you're paying attention and interested, pls lmk. I kinda feel like I'm talking into the void https://twb.ia2.lol/about.html
+
+Tags: [#TropesWithoutBorders](https://glammr.us/tags/TropesWithoutBorders) [#ao3](https://glammr.us/tags/ao3)
+
+
+[](https://glammr.us/@librarymonster/117781130646503314)
+---
+
+Library Monster - 12/13/2026
+
+[#LearningFuckYeah](https://glammr.us/tags/LearningFuckYeah) I've moved my [#TropesWithoutBorders](https://glammr.us/tags/TropesWithoutBorders) project from my DNS registrar to Cloudflare for uhh /🧐/ an R2 bucket that'll hold a 2+ gig SQLite database file that I'm gonna create by combining multiple calibre libraries (that all have the same structure for the TWB project)Got my 2 16g RAM sticks in the mail! Pumped my memory from 16 gigs > 48 😍 I can now tell Calibre to extract metadata for 146k fics AND download the 2016 ffnet archive via tor  https://twb.ia2.lol/about.html
+
+Tags: [#LearningFuckYeah](https://glammr.us/tags/LearningFuckYeah) [#TropesWithoutBorders](https://glammr.us/tags/TropesWithoutBorders)
+
+
 [](https://glammr.us/@librarymonster/117767928748270100)
 ---
 
@@ -173,26 +193,6 @@ Tags: [#TropesWithoutBorders](https://glammr.us/tags/TropesWithoutBorders) [#ao3
 Library Monster - 11/11/2026
 
 Split was easy enough to do with an online json splitter tool. Created a manifest that'll have eleventy billion chunked jsons... sheesh. Bought IA2.lol and internetapocalypsearchive.lol domains. Created the initial webpage for [#TropesWithoutBorders](https://glammr.us/tags/TropesWithoutBorders) - seems to work? It's dicey though. But actually it's SO EXCITING to see it come to life as a webpage though.
-
-Tags: [#TropesWithoutBorders](https://glammr.us/tags/TropesWithoutBorders)
-
-
-[](https://glammr.us/@librarymonster/117592433632167107)
----
-
-Library Monster - 11/10/2026
-
-Progress update on my [#AO3](https://glammr.us/tags/AO3) project [#TropesWithoutBorders](https://glammr.us/tags/TropesWithoutBorders) (see https://glammr.us/@librarymonster/117587314715855186) Imported 77k fics (1,723,000 to go 😂) (it took about 6-7 hours) into [#calibre](https://glammr.us/tags/calibre). Accidentally duplicated 4% of the import, then deleted all fics that were duped, le sigh (will re-import the whole 77k later). Got the .json catalog file though.Began on [#Codeberg](https://glammr.us/tags/Codeberg) (yay!) Got stuck uploading the json file: its upload file maximum is 100 mb & mine was approx 126. Next steps will be to split it up 👌
-
-Tags: [#ao3](https://glammr.us/tags/ao3) [#calibre](https://glammr.us/tags/calibre) [#codeberg](https://glammr.us/tags/codeberg) [#TropesWithoutBorders](https://glammr.us/tags/TropesWithoutBorders)
-
-
-[](https://glammr.us/@librarymonster/117592394983560809)
----
-
-Library Monster - 11/10/2026
-
-We're gonna call it [#TropesWithoutBorders](https://glammr.us/tags/TropesWithoutBorders) I'm gonna use this tag to track my progress on this 😅
 
 Tags: [#TropesWithoutBorders](https://glammr.us/tags/TropesWithoutBorders)
 
