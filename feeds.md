@@ -1,4 +1,12 @@
 
+[](https://glammr.us/@librarymonster/117790820781447184)
+---
+
+Library Monster - 12/15/2026
+
+No makeup this week. That time in the morning now going to an elaborate moisturizing skincare regimen so my face doesn't flake off at the Ref desk 🥲
+
+
 [](https://glammr.us/@librarymonster/117781236703830284)
 ---
 
@@ -185,16 +193,6 @@ Library Monster - 11/12/2026
 My [#TropesWithoutBorders](https://glammr.us/tags/TropesWithoutBorders) project is coming along really well!!- Added the [#AO3](https://glammr.us/tags/AO3) links to every search result. - Bold styling on terms that match the Boolean searches- You can "shuffle" the search results (it only shows 100 of all matching results; shuffling will shuffle ALL results & display the new 100)- On principle there'll be no sorting to increase odds of discovering unknown gems & playing more with Boolean operators- Implemented a "saved search" feature & it's ugly & awkward...
 
 Tags: [#TropesWithoutBorders](https://glammr.us/tags/TropesWithoutBorders) [#ao3](https://glammr.us/tags/ao3)
-
-
-[](https://glammr.us/@librarymonster/117598769914300993)
----
-
-Library Monster - 11/11/2026
-
-Split was easy enough to do with an online json splitter tool. Created a manifest that'll have eleventy billion chunked jsons... sheesh. Bought IA2.lol and internetapocalypsearchive.lol domains. Created the initial webpage for [#TropesWithoutBorders](https://glammr.us/tags/TropesWithoutBorders) - seems to work? It's dicey though. But actually it's SO EXCITING to see it come to life as a webpage though.
-
-Tags: [#TropesWithoutBorders](https://glammr.us/tags/TropesWithoutBorders)
 
 
 [BookDrop](https://bookdrop.cc/)
