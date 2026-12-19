@@ -1,4 +1,12 @@
 
+[](https://glammr.us/@librarymonster/117805814729936225)
+---
+
+Library Monster - 12/18/2026
+
+put too many spices in my tea this evening and now I can't stop coughing great
+
+
 [](https://glammr.us/@librarymonster/117796971043598847)
 ---
 
@@ -181,16 +189,6 @@ Library Monster - 11/14/2026
 [#FDQ](https://glammr.us/tags/FDQ) Fandom Discussion Question of the week https://glammr.us/@librarymonster/116997836792003968 :PHOW ARE YOU COPING [#AO3](https://glammr.us/tags/AO3)
 
 Tags: [#FDQ](https://glammr.us/tags/FDQ) [#ao3](https://glammr.us/tags/ao3)
-
-
-[](https://glammr.us/@librarymonster/117606942780322549)
----
-
-Library Monster - 11/13/2026
-
-[#TropesWithoutBorders](https://glammr.us/tags/TropesWithoutBorders) project continued today: moved my calibre library into my 8TB HDD but then the process to import epubs into that calibre library tanked. Drastic slowdown. Impossible.So okay. New plan: move all my movies & TV into the 8TB HDD. Test it with Jellyfin. If even that's slow, return the 8TB HDD (or keep it as a physical backup, I guess :(
-
-Tags: [#TropesWithoutBorders](https://glammr.us/tags/TropesWithoutBorders)
 
 
 [BookDrop](https://bookdrop.cc/)
