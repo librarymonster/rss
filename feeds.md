@@ -1,4 +1,14 @@
 
+[](https://glammr.us/@librarymonster/117830379017232610)
+---
+
+Library Monster - 12/22/2026
+
+We survived the longest night of the year!      [#Solstice](https://glammr.us/tags/Solstice)
+
+Tags: [#solstice](https://glammr.us/tags/solstice)
+
+
 [](https://glammr.us/@librarymonster/117805814729936225)
 ---
 
@@ -179,16 +189,6 @@ Library Monster - 11/14/2026
 Just watched some fan edits on tiktok of [#HungerGames](https://glammr.us/tags/HungerGames) Katniss/Peeta & now I'm gonna watch the movies with them in mind hoping for a whole new ship to sail once AO3's back up
 
 Tags: [#hungergames](https://glammr.us/tags/hungergames)
-
-
-[](https://glammr.us/@librarymonster/117616132952003174)
----
-
-Library Monster - 11/14/2026
-
-[#FDQ](https://glammr.us/tags/FDQ) Fandom Discussion Question of the week https://glammr.us/@librarymonster/116997836792003968 :PHOW ARE YOU COPING [#AO3](https://glammr.us/tags/AO3)
-
-Tags: [#FDQ](https://glammr.us/tags/FDQ) [#ao3](https://glammr.us/tags/ao3)
 
 
 [BookDrop](https://bookdrop.cc/)
