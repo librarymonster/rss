@@ -1,4 +1,22 @@
 
+[](https://glammr.us/@librarymonster/117850394039647120)
+---
+
+Library Monster - 12/26/2026
+
+I've had a low-key sore throat for 3 days straight, completely on the fence whether it'll go away or turn into a full-blown cough/illness...🍷Red 🍷 wi-i-ine 🍷 https://youtu.be/zXt56MB-3vc?is=KDQRrwnIS3KJzmeo
+
+
+[](https://glammr.us/@librarymonster/117850270796473458)
+---
+
+Library Monster - 12/26/2026
+
+[#TropesWithoutBorders](https://glammr.us/tags/TropesWithoutBorders) is coming along so nicely! I've developed a 6mth road map. Even (kinda, badly) learned how to use [#Github](https://glammr.us/tags/Github) projects for it 😎I have some final details to add to the proof of concept at https://twb.ia2.lol but then I'll work on what'll hit after all the [#ffnet](https://glammr.us/tags/ffnet) & [#AO3](https://glammr.us/tags/AO3) story metadata's up around April 2027 👀I've created a staging site on all that. If anyone wants to support me 💕 https://www.patreon.com/cw/IA2 🫶#fanfiction [#fandom](https://glammr.us/tags/fandom) [#HappyYule](https://glammr.us/tags/HappyYule)
+
+Tags: [#TropesWithoutBorders](https://glammr.us/tags/TropesWithoutBorders) [#github](https://glammr.us/tags/github) [#FFnet](https://glammr.us/tags/FFnet) [#ao3](https://glammr.us/tags/ao3) [#fanfiction](https://glammr.us/tags/fanfiction) [#fandom](https://glammr.us/tags/fandom) [#happyyule](https://glammr.us/tags/happyyule)
+
+
 [](https://glammr.us/@librarymonster/117830379017232610)
 ---
 
@@ -169,26 +187,6 @@ Library Monster - 11/22/2026
 Huge thanks to @Billydraws1 for this  GOAT pfp! https://bsky.app/profile/billydraws2.bsky.social/post/3n2snqmumtc2tBilly was a fantastic artist to commission, always positive and professional with my goofy concept and now it looks SO COOL and alsocracks me up every time I look at it (in the most delighted + satisfied way!) [#Artists](https://glammr.us/tags/Artists) [#Art](https://glammr.us/tags/Art) [#Cyberpunk](https://glammr.us/tags/Cyberpunk) [#PFPs](https://glammr.us/tags/PFPs)
 
 Tags: [#artists](https://glammr.us/tags/artists) [#art](https://glammr.us/tags/art) [#cyberpunk](https://glammr.us/tags/cyberpunk) [#PFPS](https://glammr.us/tags/PFPS)
-
-
-[](https://glammr.us/@librarymonster/117661967540209597)
----
-
-Library Monster - 11/22/2026
-
-[#TropesWithoutBorders](https://glammr.us/tags/TropesWithoutBorders) is still down bc my system is busy importing & extracting stories & their metadata. Couple wks ago, I bought an 8TB HDD to this end but it moved too slowly - even connected by SATA it took 2 days on data moving operations with calibre that my SDD takes abt 6-7 hrs to do. So, I returned it today.I might've broken my SNAP Raid setup while I was messing with my system's drives with this. Gotta take a look at that 🫣🥺
-
-Tags: [#TropesWithoutBorders](https://glammr.us/tags/TropesWithoutBorders)
-
-
-[](https://glammr.us/@librarymonster/117617444644501919)
----
-
-Library Monster - 11/14/2026
-
-Just watched some fan edits on tiktok of [#HungerGames](https://glammr.us/tags/HungerGames) Katniss/Peeta & now I'm gonna watch the movies with them in mind hoping for a whole new ship to sail once AO3's back up
-
-Tags: [#hungergames](https://glammr.us/tags/hungergames)
 
 
 [BookDrop](https://bookdrop.cc/)
