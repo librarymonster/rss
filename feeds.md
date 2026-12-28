@@ -1,4 +1,14 @@
 
+[](https://glammr.us/@librarymonster/117861319223868516)
+---
+
+Library Monster - 12/28/2026
+
+Really sick & watched [#Dune](https://glammr.us/tags/Dune) Part One & Two for the first time today. No context, never seen the 80s film or read the book. A fascinating, compelling intergalactic 1400s War of Roses, set on Tattooine, with kaiju Tremors monsters, and a Jesus-y MC. I thought it was pretty awesome. Would've liked more Jason Momoa! Loved his big brother energy. Zendaya's great. Timothy Chalamet isn't my ☕🫖 but he's playing the role well; he's not detracting from the story 👍 Looking forward to Part Three now!
+
+Tags: [#dune](https://glammr.us/tags/dune)
+
+
 [](https://glammr.us/@librarymonster/117850394039647120)
 ---
 
@@ -177,16 +187,6 @@ Library Monster - 11/23/2026
 [#Etsy](https://glammr.us/tags/Etsy) alternatives? I feel like if [#Shopify](https://glammr.us/tags/Shopify) isn't like Etsy already re: AI training & whatnot, it will be soon, so I don't want to turn to it. I have my own website; I could just keep my stuff on there with a connection to my PayPal? I wonder if there's a webring of [#IndieWeb](https://glammr.us/tags/IndieWeb) artisans that only have their stuff available for purchase on their website (that's not using Shopify, etc)...
 
 Tags: [#etsy](https://glammr.us/tags/etsy) [#shopify](https://glammr.us/tags/shopify) [#indieweb](https://glammr.us/tags/indieweb)
-
-
-[](https://glammr.us/@librarymonster/117662055263049537)
----
-
-Library Monster - 11/22/2026
-
-Huge thanks to @Billydraws1 for this  GOAT pfp! https://bsky.app/profile/billydraws2.bsky.social/post/3n2snqmumtc2tBilly was a fantastic artist to commission, always positive and professional with my goofy concept and now it looks SO COOL and alsocracks me up every time I look at it (in the most delighted + satisfied way!) [#Artists](https://glammr.us/tags/Artists) [#Art](https://glammr.us/tags/Art) [#Cyberpunk](https://glammr.us/tags/Cyberpunk) [#PFPs](https://glammr.us/tags/PFPs)
-
-Tags: [#artists](https://glammr.us/tags/artists) [#art](https://glammr.us/tags/art) [#cyberpunk](https://glammr.us/tags/cyberpunk) [#PFPS](https://glammr.us/tags/PFPS)
 
 
 [BookDrop](https://bookdrop.cc/)
