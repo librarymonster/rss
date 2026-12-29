@@ -1,4 +1,14 @@
 
+[](https://glammr.us/@librarymonster/117867060003180375)
+---
+
+Library Monster - 12/29/2026
+
+Still sick so I watched [#TheOdyssey](https://glammr.us/tags/TheOdyssey) today. It was a big story! Had issues with the casual cruelty towards dogs. I fear that's what's gonna be the most memorable thing for me :/Circe's grotesque scene transforming the men to pigs was so gross and awesomeThe ending (which I'd forgotten, so I was worried) was very satisfying
+
+Tags: [#theodyssey](https://glammr.us/tags/theodyssey)
+
+
 [](https://glammr.us/@librarymonster/117861319223868516)
 ---
 
@@ -177,16 +187,6 @@ Library Monster - 11/23/2026
 Rereading [#TheHungerGames](https://glammr.us/tags/TheHungerGames) with [#Everlark](https://glammr.us/tags/Everlark) glasses and [#Goodreads](https://glammr.us/tags/Goodreads) isn't putting it into my "Currently Reading" bucket??? Straight to jail! Rereading counts!
 
 Tags: [#thehungergames](https://glammr.us/tags/thehungergames) [#Everlark](https://glammr.us/tags/Everlark) [#goodreads](https://glammr.us/tags/goodreads)
-
-
-[](https://glammr.us/@librarymonster/117666196616962374)
----
-
-Library Monster - 11/23/2026
-
-[#Etsy](https://glammr.us/tags/Etsy) alternatives? I feel like if [#Shopify](https://glammr.us/tags/Shopify) isn't like Etsy already re: AI training & whatnot, it will be soon, so I don't want to turn to it. I have my own website; I could just keep my stuff on there with a connection to my PayPal? I wonder if there's a webring of [#IndieWeb](https://glammr.us/tags/IndieWeb) artisans that only have their stuff available for purchase on their website (that's not using Shopify, etc)...
-
-Tags: [#etsy](https://glammr.us/tags/etsy) [#shopify](https://glammr.us/tags/shopify) [#indieweb](https://glammr.us/tags/indieweb)
 
 
 [BookDrop](https://bookdrop.cc/)
