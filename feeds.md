@@ -4,7 +4,7 @@
 
 Library Monster - 12/29/2026
 
-Still sick so I watched [#TheOdyssey](https://glammr.us/tags/TheOdyssey) today. It was a big story! Had issues with the casual cruelty towards dogs. I fear that's what's gonna be the most memorable thing for me :/Circe's grotesque scene transforming the men to pigs was so gross and awesomeThe ending (which I'd forgotten, so I was worried) was very satisfying
+Still sick so I watched [#TheOdyssey](https://glammr.us/tags/TheOdyssey) today. It was a big story! Had issues with the casual cruelty towards dogs. I fear that's what's gonna be the most memorable thing for me :/Circe's grotesque scene transforming the men to pigs was so gross and awesomeThe ending (which I'd forgotten) was very satisfying
 
 Tags: [#theodyssey](https://glammr.us/tags/theodyssey)
 
