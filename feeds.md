@@ -1,4 +1,14 @@
 
+[](https://glammr.us/@librarymonster/117882821257425481)
+---
+
+Library Monster - 12/31/2026
+
+More movie reviews while super sick 🔔 2027 yay 🤧 [#TheRip](https://glammr.us/tags/TheRip) was entertaining! Always fun to see Matt Damon & Ben Affleck together (I watched Dogma recently tho and it didn't age as well as I would've liked. I remember it so fondly. But the Mooby scene was still art 🤌 [#ResidentEvil](https://glammr.us/tags/ResidentEvil) was a gas. Thought it was gonna be zombies but felt more like something out of Stranger Things? The main actor reminded me of Jorma Taccone from The Lonely Island, lol
+
+Tags: [#TheRip](https://glammr.us/tags/TheRip) [#residentevil](https://glammr.us/tags/residentevil)
+
+
 [](https://glammr.us/@librarymonster/117867060003180375)
 ---
 
@@ -177,16 +187,6 @@ Library Monster - 11/24/2026
 [#TropesWithoutBorders](https://glammr.us/tags/TropesWithoutBorders) I think I'm gonna upload the catalog when I hit 500,000 stories. I'm not sure if that's halfway through the completed fics on this AO3 archive or not; I only know there's about 1,800,000 total. I could wait until I've got 900,000 for a true "I'm halfway through" milestone but I'm feeling restless...
 
 Tags: [#TropesWithoutBorders](https://glammr.us/tags/TropesWithoutBorders)
-
-
-[](https://glammr.us/@librarymonster/117666344674458047)
----
-
-Library Monster - 11/23/2026
-
-Rereading [#TheHungerGames](https://glammr.us/tags/TheHungerGames) with [#Everlark](https://glammr.us/tags/Everlark) glasses and [#Goodreads](https://glammr.us/tags/Goodreads) isn't putting it into my "Currently Reading" bucket??? Straight to jail! Rereading counts!
-
-Tags: [#thehungergames](https://glammr.us/tags/thehungergames) [#Everlark](https://glammr.us/tags/Everlark) [#goodreads](https://glammr.us/tags/goodreads)
 
 
 [BookDrop](https://bookdrop.cc/)
